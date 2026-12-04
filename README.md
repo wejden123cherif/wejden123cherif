@@ -32,6 +32,10 @@ I’m focused on **Cloud Security, DevSecOps, AI-assisted SOC, and Security Engi
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571)
 ![Suricata](https://img.shields.io/badge/Suricata-EF3B2D)
+![Splunk](https://img.shields.io/badge/Splunk-SIEM-000000?logo=splunk&logoColor=white)
+![Zeek](https://img.shields.io/badge/Zeek-Network_Monitoring-167D9A)
+![Grafana](https://img.shields.io/badge/Grafana-Observability-F46800?logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
 ![Falco](https://img.shields.io/badge/Falco-00AEC7?logo=falco&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24)
 ![Prowler](https://img.shields.io/badge/Prowler-Cloud_Audit-111827)
@@ -46,6 +50,30 @@ I’m focused on **Cloud Security, DevSecOps, AI-assisted SOC, and Security Engi
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 ## Flagship projects
+
+### Hybrid SOC — network and endpoint detection engineering
+
+Designed and deployed a segmented four-VM security laboratory combining Suricata, Zeek, Wazuh and Splunk. Implemented custom network detections, centralized JSON ingestion, scheduled SPL alerts and real-time endpoint file integrity monitoring. Documented cross-source correlation and Grafana dashboard design, with reproducible configurations and operational screenshots. A recorded ingestion check captured 10,885 network telemetry events across two indexes.
+
+`Suricata` `Zeek` `Wazuh` `Splunk` `SPL` `Linux` `VMware`
+
+[View repository](https://github.com/wejden123cherif/Hybrid-SOC) · [Architecture](https://github.com/wejden123cherif/Hybrid-SOC/blob/main/docs/architecture.md) · [Implementation evidence](https://github.com/wejden123cherif/Hybrid-SOC/tree/main/evidence)
+
+### PyHunter — threat hunting and digital investigation
+
+Developed a local-first Python investigation toolkit for PCAP, Linux authentication logs and Windows EVTX. Combines configurable YAML detection rules, IOC matching, MITRE ATT&CK enrichment, evidence-linked timelines and case reporting through a Flask dashboard and CLI.
+
+`Python` `Scapy` `Flask` `EVTX` `YAML` `MITRE ATT&CK`
+
+[View repository](https://github.com/wejden123cherif/PyHunter)
+
+### VulnBank — DevSecOps pipeline and Kubernetes hardening
+
+Built an educational GitLab CI/CD workflow integrating SAST, secret detection, vulnerability scanning, security regression tests and OWASP ZAP. Deployed a containerized Flask/PostgreSQL workload in a local Minikube lab with security contexts, NetworkPolicies, restricted RBAC and Prometheus/Grafana monitoring.
+
+`GitLab CI/CD` `Semgrep` `Gitleaks` `Trivy` `SonarQube` `Kubernetes` `Helm` `OWASP ZAP`
+
+[View repository](https://github.com/wejden123cherif/vulnbank-devsecops)
 
 ### MedFlow AI — AI-assisted SOC investigation
 
@@ -79,7 +107,11 @@ Collaborated on a certification platform with a Dockerized Next.js/Flask stack a
 
 [View repository](https://github.com/wejden123cherif/Summerinternship)
 
-## Additional security projects
+## Additional security and cloud-native projects
+
+- **KubeSentinel — Kubernetes incident investigation:** K3s observability lab, Prometheus/Grafana monitoring, read-only FastAPI integration with least-privilege RBAC, and rule-based incident reporting. [Repository](https://github.com/wejden123cherif/KubeSentinel)
+- **AmbuLink — cloud-native technical assessment:** FastAPI/PostgreSQL proof of concept with hardened containers, Docker Compose, integration tests, CI configuration and Kubernetes deployment references. [Repository](https://github.com/wejden123cherif/ambulink-ing06-cloud-native)
+- **Orchestryx — cyber range platform:** repository featuring an AWS CDK platform architecture, Cognito authentication, FastAPI control plane and asynchronous Celery/SQS lifecycle workflows. [Repository](https://github.com/wejden123cherif/orchestryx-main)
 
 - **OWASP Juice Shop assessment:** Isolated Docker lab assessment using Burp Suite and FoxyProxy. The academic report documented 12 findings (5 critical, 7 high), with CVSS ratings, evidence, proof of concepts, and remediation guidance. [Project post](https://www.linkedin.com/posts/wejden-cherif_owasp-juice-shop-report-activity-7442318146016911360-_yim)
 - **Network intrusion detection system:** Python/Scapy project exploring ARP spoofing, ARP flooding, and TCP SYN flood detection with a Flask dashboard. [View repository](https://github.com/wejden123cherif/IDS_Project)
